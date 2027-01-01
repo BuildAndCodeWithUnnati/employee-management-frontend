@@ -1,7 +1,7 @@
 import '../css/Header.css';
-import { Bell } from 'lucide-react';
+import { Bell, Power } from 'lucide-react';
 
-function Header() {
+function Header({ onLogout }) {
     return (
         <header className="dashboard-header">
 
@@ -14,6 +14,9 @@ function Header() {
 
                 <button className="notification-btn">
                     <Bell size={22} strokeWidth={2.2} />
+                </button>
+                <button className="logout-btn" onClick={onLogout} title="Logout">
+                    <Power  size={20} />
                 </button>
 
                 <div className="profile-section">
