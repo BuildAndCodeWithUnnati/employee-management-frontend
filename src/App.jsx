@@ -1,17 +1,27 @@
+import { useState } from 'react';
 import './App.css';
-import Sidebar from './components/Sidebar';
-import Header from './components/Header';
+import Dashboard from './components/Dashboard';
+import Login from './components/Login';
 
 function App() {
-  return (
-    <div className="app-container">
 
-      <Sidebar />
-      <main className="main-content">
-      <Header />
-        <h1>Employee Management Dashboard</h1>
-      </main>
-    </div>
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+
+   const onLogin = () => {
+        setIsLoggedIn(true);
+    };
+
+    const onLogout = () => {
+        setIsLoggedIn(false);
+    };
+
+  return (
+    <>
+      {isLoggedIn ? 
+      <Dashboard onLogout={onLogout} />: 
+      <Login onLogin={onLogin} />};
+
+    </>
   );
 }
 

@@ -71,3 +71,21 @@
     color: #1765c5;
     transform: scale(1.1);
 }
+
+.logout-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #34445c;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.logout-btn:hover {
+    background-color: #fff1f0;
+    color: #d9363e;
+}

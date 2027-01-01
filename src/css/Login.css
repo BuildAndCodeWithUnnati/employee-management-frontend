@@ -1,0 +1,167 @@
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f7fb;
+    padding: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(16, 41, 79, 0.08);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.login-header h1 {
+    font-size: 25px;
+    color: #10294f;
+    margin-bottom: 10px;
+}
+
+.login-header p {
+    font-size: 14px;
+    color: #7b8798;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #34445c;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #dce3ed;
+    border-radius: 8px;
+    padding: 0 13px;
+    color: #7b8798;
+}
+
+.input-wrapper:focus-within {
+    border-color: #1765c5;
+}
+
+.input-wrapper input {
+    width: 100%;
+    height: 46px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    color: #10294f;
+}
+
+.input-wrapper input::placeholder {
+    color: #a0aaba;
+}
+
+.login-btn {
+    height: 48px;
+    background-color: #1765c5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.login-btn:hover {
+    background-color: #10294f;
+}
+
+.role-toggle {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #7b8798;
+    font-size: 14px;
+}
+
+.role-toggle span.selected {
+    color: #1765c5;
+    font-weight: 600;
+}
+
+.toggle-switch {
+    width: 48px;
+    height: 26px;
+    border: none;
+    border-radius: 20px;
+    background-color: #1765c5;
+    padding: 3px;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.toggle-circle {
+    display: block;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: white;
+    transition: transform 0.25s ease;
+}
+
+.toggle-switch.employee {
+    background-color: #1765c5;
+}
+
+.toggle-switch.employee .toggle-circle {
+    transform: translateX(22px);
+}
+
+.password-toggle {
+    background: transparent;
+    border: none;
+    color: #7b8798;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.password-toggle:hover {
+    color: #1765c5;
+}
+
+.forgot-password {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.forgot-password a {
+    color: #1765c5;
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.forgot-password a:hover {
+    color: #10294f;
+    text-decoration: underline;
+}
