@@ -1,7 +1,13 @@
 import '../css/Sidebar.css';
+import {
+    LayoutDashboard,
+    Users,
+    UserPlus,
+    Settings
+} from 'lucide-react';
 
-function Sidebar(){
- return (
+function Sidebar() {
+    return (
         <aside className="sidebar">
 
             <div className="sidebar-logo">
@@ -12,22 +18,22 @@ function Sidebar(){
             <nav className="sidebar-nav">
 
                 <a href="#" className="nav-item active">
-                    <span>🏠</span>
+                    <LayoutDashboard size={20} />
                     Dashboard
                 </a>
 
                 <a href="#" className="nav-item">
-                    <span>👥</span>
+                    <Users size={20} />
                     Employees
                 </a>
 
                 <a href="#" className="nav-item">
-                    <span>➕</span>
+                    <UserPlus size={20} />
                     Add Employee
                 </a>
 
                 <a href="#" className="nav-item">
-                    <span>⚙️</span>
+                    <Settings size={20} />
                     Settings
                 </a>
 
