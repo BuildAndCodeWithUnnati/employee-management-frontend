@@ -1,31 +1,31 @@
+
 import { useState } from 'react';
 import './App.css';
-import Dashboard from './pages/Dashboard';
-import Login from './pages/Login';
-import MainLayout from './layouts/MainLayout';
+import AppRoutes from './routes/AppRoutes';
 
 function App() {
 
-  const [isLoggedIn, setIsLoggedIn] = useState(false);
+    const [isLoggedIn, setIsLoggedIn] = useState(
+        localStorage.getItem('isLoggedIn') === 'true'
+    );
 
-  const onLogin = () => {
-    setIsLoggedIn(true);
-  };
+    const onLogin = () => {
+        setIsLoggedIn(true);
+        localStorage.setItem('isLoggedIn', 'true');
+    };
 
-  const onLogout = () => {
-    setIsLoggedIn(false);
-  };
+    const onLogout = () => {
+        setIsLoggedIn(false);
+        localStorage.removeItem('isLoggedIn');
+    };
 
-  return (
-    <>
-      {isLoggedIn ?
-        (<MainLayout onLogout={onLogout}>
-          <Dashboard />
-        </MainLayout>) :
-        <Login onLogin={onLogin} />}
-
-    </>
-  );
+    return (
+        <AppRoutes
+            isLoggedIn={isLoggedIn}
+            onLogin={onLogin}
+            onLogout={onLogout}
+        />
+    );
 }
 
 export default App;

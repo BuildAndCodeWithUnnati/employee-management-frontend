@@ -1,4 +1,7 @@
+
 import '../css/Sidebar.css';
+import { NavLink } from 'react-router';
+
 import {
     LayoutDashboard,
     Users,
@@ -17,25 +20,25 @@ function Sidebar() {
 
             <nav className="sidebar-nav">
 
-                <a href="#" className="nav-item active">
+                <NavLink to="/dashboard" className="nav-item">
                     <LayoutDashboard size={20} />
                     Dashboard
-                </a>
+                </NavLink>
 
-                <a href="#" className="nav-item">
+                <NavLink to="/employees" end className="nav-item">
                     <Users size={20} />
                     Employees
-                </a>
+                </NavLink>
 
-                <a href="#" className="nav-item">
+                <NavLink to="/employees/add" className="nav-item">
                     <UserPlus size={20} />
                     Add Employee
-                </a>
+                </NavLink>
 
-                <a href="#" className="nav-item">
+                <NavLink to="/settings" className="nav-item">
                     <Settings size={20} />
                     Settings
-                </a>
+                </NavLink>
 
             </nav>
         </aside>
