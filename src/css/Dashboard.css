@@ -1,0 +1,15 @@
+.dashboard-page {
+    width: 100%;
+    padding: 20px;
+}
+
+.dashboard-page h1 {
+    font-size: 26px;
+    color: #10294f;
+    margin-bottom: 10px;
+}
+
+.dashboard-page p {
+    font-size: 15px;
+    color: #64748b;
+}

@@ -38,12 +38,6 @@ function Sidebar() {
                 </a>
 
             </nav>
-
-            <div className="sidebar-footer">
-                <p>© 2027 Employee Management</p>
-                <p>All rights reserved.</p>
-            </div>
-
         </aside>
     );
 }

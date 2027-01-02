@@ -1,0 +1,10 @@
+.app-footer {
+    padding: 12px 30px;
+    text-align: center;
+    background-color: #ffffff;
+    border-top: 1px solid #e8edf4;
+    color: #7b8798;
+    font-size: 12px;
+    line-height: 1.2;
+    flex-shrink: 0;
+}
