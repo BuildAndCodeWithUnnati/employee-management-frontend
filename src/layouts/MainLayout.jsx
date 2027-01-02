@@ -2,8 +2,9 @@ import Sidebar from '../components/Sidebar';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import '../App.css';
+import { Outlet } from 'react-router';
 
-function MainLayout({ children, onLogout }) {
+function MainLayout({ onLogout }) {
     return (
         <div className="app-container">
             <Sidebar />
@@ -12,7 +13,7 @@ function MainLayout({ children, onLogout }) {
                 <Header onLogout={onLogout} />
 
                 <main className="main-content">
-                    {children}
+                     <Outlet />
                 </main>
 
                 <Footer />
