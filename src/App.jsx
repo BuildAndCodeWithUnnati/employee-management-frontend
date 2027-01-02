@@ -1,25 +1,28 @@
 import { useState } from 'react';
 import './App.css';
-import Dashboard from './components/Dashboard';
-import Login from './components/Login';
+import Dashboard from './pages/Dashboard';
+import Login from './pages/Login';
+import MainLayout from './layouts/MainLayout';
 
 function App() {
 
   const [isLoggedIn, setIsLoggedIn] = useState(false);
 
-   const onLogin = () => {
-        setIsLoggedIn(true);
-    };
+  const onLogin = () => {
+    setIsLoggedIn(true);
+  };
 
-    const onLogout = () => {
-        setIsLoggedIn(false);
-    };
+  const onLogout = () => {
+    setIsLoggedIn(false);
+  };
 
   return (
     <>
-      {isLoggedIn ? 
-      <Dashboard onLogout={onLogout} />: 
-      <Login onLogin={onLogin} />};
+      {isLoggedIn ?
+        (<MainLayout onLogout={onLogout}>
+          <Dashboard />
+        </MainLayout>) :
+        <Login onLogin={onLogin} />}
 
     </>
   );
